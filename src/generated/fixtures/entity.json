@@ -1,0 +1,18 @@
+[
+    {
+        "entity_name": "worker_profile",
+        "description": "Target for external table ingest",
+        "fields": [
+            {
+                "field_name": "worker_profile_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    }
+]
